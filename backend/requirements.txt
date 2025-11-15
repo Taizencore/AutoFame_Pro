@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+redis
+celery
+stripe
+openai
+requests
